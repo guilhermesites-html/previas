@@ -141,6 +141,7 @@ nav.op .mb span:first-child{transform:translateY(4px) rotate(45deg)}nav.op .mb s
 .pl h3 small{display:block;font:500 14px/1.4 'Manrope';color:var(--mut);font-style:normal;margin-top:6px}
 .pl .v{font:italic 800 clamp(26px,3.4vw,40px)/1 var(--hd);color:var(--p);text-align:right;position:relative;font-variant-numeric:tabular-nums}
 .pl .v.q{font:600 15px/1.2 var(--hd);font-style:normal;color:var(--mut);letter-spacing:.06em;text-transform:uppercase}
+.pl .mat{padding:16px 22px;font-size:15px;white-space:nowrap}
 .pl .go{width:48px;height:48px;border:1px solid #4a3a43;display:grid;place-items:center;position:relative;transition:background .3s,border-color .3s;cursor:pointer}
 .pl .go svg{width:18px;stroke:#fff}
 .pl li:hover .go{background:var(--p);border-color:var(--p)}
@@ -195,7 +196,7 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;ali
  .tgrid{grid-template-columns:1fr;gap:26px}
  .sg{grid-template-columns:1fr}.sc{min-height:380px}
  .gal{grid-template-columns:1fr 1fr;grid-template-rows:240px 170px 170px}.gal figure:first-child{grid-column:span 2;grid-row:auto}
- .pl li{grid-template-columns:1fr auto;gap:10px}.pl .go{display:none}
+ .pl li{grid-template-columns:1fr auto;gap:12px 10px}.pl .mat{grid-column:1/-1;justify-content:center;width:100%;padding:18px;font-size:16px}
  .pl li.hl h3::after{display:table;margin:8px 0 0}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .ln span{transform:none}.hero .lead,.cta,.meta{opacity:1}.clock .pr{stroke-dashoffset:0}}
@@ -269,13 +270,13 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;ali
  <div class="tag"><b>Planos</b> Sem complicação</div>
  <h2 class="rv">Escolha seu <span class="s">plano</span></h2>
  <ul class="pl">
-  <li class="hl rv"><h3>Funcional na areia · Mensal<small>Segunda, quarta e sexta</small></h3><span class="v">R$ 90</span><a class="go wa" aria-label="Escolher" data-m="Oi, vim pelo site e quero o plano mensal do funcional na areia (R$90)."><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-  <li class="rv"><h3>Trimestral<small>3 meses de treino</small></h3><span class="v q">Valor no WhatsApp</span><a class="go wa" aria-label="Escolher" data-m="Oi, vim pelo site e quero saber o valor do plano trimestral."><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-  <li class="rv"><h3>Semestral<small>6 meses de treino</small></h3><span class="v q">Valor no WhatsApp</span><a class="go wa" aria-label="Escolher" data-m="Oi, vim pelo site e quero saber o valor do plano semestral."><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-  <li class="rv"><h3>Anual<small>O ano inteiro na Intense</small></h3><span class="v q">Valor no WhatsApp</span><a class="go wa" aria-label="Escolher" data-m="Oi, vim pelo site e quero saber o valor do plano anual."><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-  <li class="rv"><h3>Musculação personalizada e personal<small>Montado de acordo com seu objetivo</small></h3><span class="v q">Valor no WhatsApp</span><a class="go wa" aria-label="Escolher" data-m="Oi, vim pelo site e quero saber os valores da musculação personalizada e do personal."><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+  <li class="hl rv"><h3>Funcional na areia · Mensal<small>Segunda, quarta e sexta</small></h3><span class="v">R$ 90</span><a class="b mat wa" data-m="Oi, vim pelo site e quero o plano mensal do funcional na areia (R$90)."><span class="t"><span>Fazer minha matrícula</span><span>Fazer minha matrícula</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+  <li class="rv"><h3>Trimestral<small>3 meses de treino</small></h3><span class="v q">Valor no WhatsApp</span><a class="b mat wa" data-m="Oi, vim pelo site e quero saber o valor do plano trimestral."><span class="t"><span>Fazer minha matrícula</span><span>Fazer minha matrícula</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+  <li class="rv"><h3>Semestral<small>6 meses de treino</small></h3><span class="v q">Valor no WhatsApp</span><a class="b mat wa" data-m="Oi, vim pelo site e quero saber o valor do plano semestral."><span class="t"><span>Fazer minha matrícula</span><span>Fazer minha matrícula</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+  <li class="rv"><h3>Anual<small>O ano inteiro na Intense</small></h3><span class="v q">Valor no WhatsApp</span><a class="b mat wa" data-m="Oi, vim pelo site e quero saber o valor do plano anual."><span class="t"><span>Fazer minha matrícula</span><span>Fazer minha matrícula</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+  <li class="rv"><h3>Musculação personalizada e personal<small>Montado de acordo com seu objetivo</small></h3><span class="v q">Valor no WhatsApp</span><a class="b mat wa" data-m="Oi, vim pelo site e quero saber os valores da musculação personalizada e do personal."><span class="t"><span>Fazer minha matrícula</span><span>Fazer minha matrícula</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
  </ul>
- <p class="note">Toque no plano pra falar direto com a gente no WhatsApp.</p>
+ <p class="note">O botão abre o WhatsApp da Intense com o plano já escrito.</p>
 </div></section>
 
 <section id="estrutura" style="padding-top:20px"><div class="w">
