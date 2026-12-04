@@ -150,7 +150,7 @@ h2 em,h1 em{font-style:normal;color:var(--n)}
 footer{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:90px;padding-top:22px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;text-align:left}
 footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--n)}
 .fab{position:fixed;right:18px;bottom:18px;z-index:60;animation:fin .8s var(--e) 1.2s both}
-.fb{display:flex;align-items:center;gap:8px;background:var(--n,#9be51a);color:#0b0d08;font:700 15px/1 "Chakra Petch",sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:14px 16px 14px 18px;border-radius:4px;clip-path:polygon(0 0,100% 0,100% 72%,88% 100%,0 100%);cursor:pointer;text-decoration:none;transition:transform .2s}.fb svg{width:18px;height:18px}.fb:active{transform:scale(.94)}.fab .fb{box-shadow:0 0 0 3px var(--k),0 0 24px rgba(155,229,26,.55)}
+.fb{display:flex;align-items:center;gap:8px;background:var(--n,#9be51a);color:#0b0d08;font:700 15px/1 "Chakra Petch",sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:14px 16px 14px 18px;border-radius:4px;clip-path:polygon(0 0,100% 0,100% 72%,88% 100%,0 100%);cursor:pointer;text-decoration:none;transition:transform .2s}.fb svg{width:18px;height:18px}.fb:active{transform:scale(.94)}.fw{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25D366;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .2s}.fw svg{width:34px;height:34px}.fw:active{transform:scale(.92)}.fab .xx{box-shadow:0 0 0 3px var(--k),0 0 24px rgba(155,229,26,.55)}
 @keyframes fin{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:none}}
 @media (max-width:1000px){.tg{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){
@@ -163,7 +163,7 @@ footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-col
 }
 @media (max-width:480px){.top .b span{display:none}.top .b{padding:0 16px}.hero h1{font-size:16vw}.sec h2{font-size:12vw}.hero .cta .b{width:100%;justify-content:space-between}.end h2{font-size:12vw}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.fx,.hpic,.hero h1 .l>span{opacity:1!important;transform:none!important}.zig path{stroke-dashoffset:0!important}}
-.igb{display:inline-flex;gap:8px;align-items:center;border:2px solid #9be51a;color:#9be51a;padding:12px 18px;border-radius:999px;font-weight:600;text-decoration:none;margin:14px 0 70px;transition:background .25s,color .25s}.igb:hover,.igb:active{background:#9be51a;color:#0b0d08}.igb b{font-weight:700}
+.igb{display:inline-flex;gap:8px;align-items:center;border:2px solid #9be51a;color:#9be51a;padding:12px 18px;border-radius:999px;font-weight:600;text-decoration:none;margin:14px 0 70px;transition:background .25s,color .25s}.igb:hover,.igb:active{background:#9be51a;color:#0b0d08}.igb svg{width:20px;height:20px;flex:none}.igb b{font-weight:700}
 </style>
 </head>
 <body>
@@ -268,7 +268,7 @@ footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-col
  <span class="k rv"><b>6</b>Visita</span>
  <h2 class="rv">Vem pra <em>Extreme</em></h2>
  <div class="now">
-  <div class="big rv"><small>Hoje</small><h3 id="hd">Sexta</h3><p id="hh" style="font:600 22px var(--hd);margin-top:6px;color:var(--mut)">05:00 às 22:30</p><span class="st" id="st"><i></i><span>Aberta agora</span></span></div>
+  <div class="big rv"><small>Hoje</small><h3 id="hd">Sexta</h3><p id="hh" style="font:600 22px var(--hd);margin-top:6px;color:var(--mut)">05:00 às 22:30</p><span class="st" id="st"><i></i><span>Aberta agora</span></span><a class="igb" style="margin:16px 0 0" href="https://instagram.com/xtreme_fit.academia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@xtreme_fit.academia</a></div>
   <ul class="days rv" id="days"><li data-d="1"><b>Segunda</b><span>05:00 – 22:30</span></li><li data-d="2"><b>Terça</b><span>05:00 – 22:30</span></li><li data-d="3"><b>Quarta</b><span>05:00 – 22:30</span></li><li data-d="4"><b>Quinta</b><span>05:00 – 22:30</span></li><li data-d="5"><b>Sexta</b><span>05:00 – 22:30</span></li><li data-d="6"><b>Sábado</b><span>06–12 · 15–21</span></li><li data-d="0"><b>Domingo</b><span>08:00 – 12:00</span></li></ul>
  </div>
  <div class="addr">
@@ -296,10 +296,10 @@ footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-col
  <span class="k rv" style="position:relative"><b>X</b>Janeiro é o mês de começar</span>
  <h2 class="rv" style="margin-top:18px">Disciplina hoje,<span>resultados sempre.</span></h2>
  <div class="cta rv"><a class="b wa" data-m="Oi, vim pelo site e quero começar a treinar na Extreme Fit."><span>Quero fazer parte do time</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="b g wa" data-m="Oi, vim pelo site da Extreme Fit e tenho uma dúvida."><span>Tirar uma dúvida</span></a></div>
- <footer><span>Extreme Fit Academia · Av. JK, Qd 12, Lt 43, Vale Dourado · Canaã dos Carajás-PA</span><a class="igb" href="https://instagram.com/xtreme_fit.academia" target="_blank" rel="noopener">Seguir no Instagram <b>@xtreme_fit.academia</b></a></footer>
+ <footer><span>Extreme Fit Academia · Av. JK, Qd 12, Lt 43, Vale Dourado · Canaã dos Carajás-PA</span><a class="igb" href="https://instagram.com/xtreme_fit.academia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Seguir no Instagram <b>@xtreme_fit.academia</b></a></footer>
 </section>
 
-<div class="fab"><a class="fb wa" aria-label="Falar no WhatsApp" data-m="Oi, vim pelo site da Extreme Fit."><span>WhatsApp</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+<div class="fab"><a class="fw wa" aria-label="Falar no WhatsApp" data-m="Oi, vim pelo site da Extreme Fit."><svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7C28.7 8.6 23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a></div>
 <div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><img alt=""><button>Fechar</button></div>
 
 <script>
