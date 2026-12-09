@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start Fit Academia · Capanema-PA</title>
+<meta name="description" content="Start Fit Academia em Capanema-PA. Musculação, Muay Thai e Esquenta de sábado. Segunda a sexta das 5h às 23h.">
+<meta property="og:title" content="Start Fit Academia · Capanema">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--bg2:#141414;--ln:#262626;--y:#ffd21f;--o:#ff6a1a;--tx:#f5f5f0;--mut:#a3a39a;--hd:'Bebas Neue',sans-serif;--e:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 'Work Sans',sans-serif;overflow-x:hidden}
+::selection{background:var(--y);color:#000}
+a{color:inherit;text-decoration:none}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:90px 0;position:relative}
+h1,h2,h3{font-family:var(--hd);font-weight:400;line-height:.9;letter-spacing:.01em;text-transform:uppercase}
+h2{font-size:clamp(52px,8vw,104px)}
+h2 span{color:var(--y)}
+.lb{display:inline-flex;align-items:center;gap:10px;font:800 12px/1 'Work Sans';letter-spacing:.24em;text-transform:uppercase;color:#000;background:var(--y);padding:7px 10px;margin-bottom:18px;transform:skewX(-10deg)}
+.lb>*{transform:skewX(10deg)}
+.lead{color:var(--mut);font-size:18px;max-width:540px}
+.stripes{height:14px;background:repeating-linear-gradient(-45deg,var(--y) 0 18px,#000 18px 36px);background-size:51px 14px;animation:st 1.2s linear infinite}
+@keyframes st{to{background-position:51px 0}}
+.b{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;font:800 15px/1 'Work Sans';letter-spacing:.08em;text-transform:uppercase;padding:19px 26px;background:var(--y);color:#000;border:0;overflow:hidden;isolation:isolate;cursor:pointer;transition:transform .2s;touch-action:manipulation;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.b::before{content:"";position:absolute;inset:0;background:#fff;transform:translateY(101%);transition:transform .4s var(--e);z-index:-1}
+.b:hover::before,.b.tap::before{transform:none}
+.b:active{transform:scale(.96)}
+.b .ar{transition:transform .35s var(--e)}.b:hover .ar{transform:translateX(5px)}
+.b.ol{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 2px #3a3a3a;clip-path:none;border-radius:50px}
+.b.ol::before{background:var(--y)}.b.ol:hover,.b.ol.tap{color:#000}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s}
+nav.on{background:rgba(10,10,10,.94);box-shadow:0 1px 0 var(--ln)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font:34px/1 var(--hd);letter-spacing:.02em}.logo b{color:var(--y);font-weight:400}
+.nl{display:flex;gap:26px;font:700 13px/1 'Work Sans';letter-spacing:.12em;text-transform:uppercase}
+.nl a:hover{color:var(--y)}
+.mb{display:none;width:46px;height:46px;background:var(--y);color:#000;border:0;cursor:pointer;font:800 11px/1 'Work Sans';text-transform:uppercase}
+.hero{min-height:92svh;display:flex;align-items:flex-end;padding:120px 0 60px;overflow:hidden;position:relative}
+.hero::before{content:"START";position:absolute;right:-2vw;top:14%;font:clamp(160px,32vw,440px)/.8 var(--hd);color:transparent;-webkit-text-stroke:2px #1f1f1f;pointer-events:none;animation:sl 1.6s var(--e) both}
+@keyframes sl{from{transform:translateX(18%);opacity:0}}
+.hero .w{position:relative}
+.hero h1{font-size:clamp(72px,13vw,170px)}
+.hero h1 .l{display:block;overflow:hidden}
+.hero h1 .l b{display:block;font-weight:400;transform:translateY(105%);animation:up .9s var(--e) forwards}
+.hero h1 .l:nth-child(2) b{animation-delay:.12s;color:var(--y)}
+@keyframes up{to{transform:none}}
+.hero .lead{margin:22px 0 30px;opacity:0;animation:fd .8s .45s forwards}
+.cta{display:flex;flex-wrap:wrap;gap:12px;opacity:0;animation:fd .8s .6s forwards}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-weight:600;color:#d6d6cf;opacity:0;animation:fd .8s .75s forwards}
+.meta b{color:var(--y);font:24px/1 var(--hd)}
+@keyframes fd{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.st{display:inline-flex;align-items:center;gap:8px}.st i{width:10px;height:10px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}.st.off i{background:#ff5d5d;box-shadow:0 0 10px #ff5d5d}
+.soon{position:relative;background:repeating-linear-gradient(-45deg,#151515 0 22px,#111 22px 44px);border:1px solid var(--ln);display:grid;place-content:center;text-align:center;gap:8px;overflow:hidden}
+.soon b{font:clamp(40px,6vw,72px)/1 var(--hd);color:transparent;-webkit-text-stroke:1.5px rgba(255,210,31,.55)}
+.soon span{font:800 11px/1 'Work Sans';letter-spacing:.2em;text-transform:uppercase;background:var(--y);color:#000;padding:7px 10px;justify-self:center}
+.soon::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,210,31,.08) 50%,transparent 70%);transform:translateX(-100%);animation:sh 3.5s infinite}
+@keyframes sh{to{transform:translateX(100%)}}
+.mods{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;margin-top:40px}
+.md{background:var(--bg2);border:1px solid var(--ln);display:flex;flex-direction:column;overflow:hidden;transition:transform .45s var(--e),border-color .35s}
+.md:hover{transform:translateY(-6px);border-color:var(--y)}
+.md .soon{aspect-ratio:16/10;border:0;border-bottom:1px solid var(--ln)}
+.md .tx{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.md h3{font-size:44px}.md p{color:var(--mut)}
+.md .tag{font:800 12px/1 'Work Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--y)}
+.md .b{margin-top:auto;align-self:flex-start}
+.esq{background:var(--y);color:#000;overflow:hidden}
+.esq .w{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.esq h2 span{color:#000;-webkit-text-stroke:0;background:#000;color:var(--y);padding:0 10px}
+.esq p{font-size:18px;margin:16px 0 0;color:#2b2500;max-width:480px}
+.pr2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pc2{background:#000;color:var(--tx);padding:26px 22px;transform:rotate(-2deg);transition:transform .4s var(--e)}
+.pc2:nth-child(2){transform:rotate(2deg);background:#1a1a1a}
+.pc2:hover{transform:rotate(0) scale(1.03)}
+.pc2 small{font:800 12px/1 'Work Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+.pc2 b{display:block;font:72px/1 var(--hd);margin-top:10px}
+.esq .b{background:#000;color:var(--y);margin-top:24px}.esq .b::before{background:#fff}.esq .b:hover{color:#000}
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.pl{background:var(--bg2);border:1px solid var(--ln);padding:28px 22px 22px;display:flex;flex-direction:column;gap:10px;position:relative;transition:transform .4s var(--e),border-color .35s}
+.pl:hover{transform:translateY(-5px);border-color:var(--y)}
+.pl .n{font:60px/1 var(--hd);color:var(--y)}.pl .n small{font:700 13px/1 'Work Sans';color:var(--mut);letter-spacing:.1em;text-transform:uppercase;margin-left:6px}
+.pl h3{font-size:36px}.pl p{color:var(--mut);font-size:15px}
+.pl .v{font:700 15px/1 'Work Sans';padding:16px 0;border-top:1px solid var(--ln);margin-top:auto}
+.pl .b{width:100%}
+.pl.hl{border-color:var(--y)}.pl.hl::before{content:"Pra janeiro";position:absolute;top:-12px;left:20px;background:var(--y);color:#000;font:800 11px/1 'Work Sans';letter-spacing:.12em;text-transform:uppercase;padding:6px 10px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px;margin-top:40px}
+.gal .soon:first-child{grid-row:span 2}
+.vis .w{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.hrs{list-style:none;margin-top:28px;border-top:3px solid var(--y)}
+.hrs li{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid var(--ln);font-variant-numeric:tabular-nums}
+.hrs b{font:24px/1 var(--hd);letter-spacing:.03em}.hrs span{color:var(--mut);text-align:right}
+.hrs li.td b,.hrs li.td span{color:var(--y)}
+.loc{background:var(--bg2);border:1px solid var(--ln);padding:34px 28px}
+.loc h3{font-size:clamp(40px,5vw,60px);margin:6px 0 8px}
+.loc p{color:var(--mut)}
+.loc .acts{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.igb{display:flex;align-items:center;justify-content:center;gap:10px;border:2px solid var(--y);padding:15px 20px;border-radius:50px;font:800 14px/1 'Work Sans';letter-spacing:.06em;color:var(--y);transition:background .3s,color .3s}
+.igb svg{width:22px;height:22px}.igb:hover{background:var(--y);color:#000}
+.fin{text-align:center;padding:120px 0}
+.fin h2{font-size:clamp(64px,12vw,160px)}
+.fin p{color:var(--mut);margin:16px auto 30px;max-width:460px;font-size:18px}
+footer{border-top:1px solid var(--ln);padding:26px 0 100px;font-size:14px;color:var(--mut)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.45);cursor:pointer;animation:pop .8s 1.2s var(--e) both}
+.fab svg{width:34px;height:34px}
+@keyframes pop{from{transform:scale(0)}to{transform:none}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--e),transform .8s var(--e)}.rv.in{opacity:1;transform:none}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+@media(max-width:900px){
+ section{padding:70px 0}
+ .nl{position:fixed;top:70px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:10px 20px 24px;border-bottom:3px solid var(--y);clip-path:inset(0 0 100% 0);transition:clip-path .45s var(--e)}
+ nav.op .nl{clip-path:inset(0)}nav.op{background:var(--bg)}
+ .nl a{font:30px/1 var(--hd);padding:14px 0;border-bottom:1px solid var(--ln)}
+ .mb{display:block}
+ .hero{min-height:84svh}.hero::before{top:18%}
+ .mods{grid-template-columns:1fr}
+ .esq .w{grid-template-columns:1fr;gap:30px}
+ .pg{grid-template-columns:1fr 1fr;gap:12px}.pl{padding:24px 14px 14px}.pl h3{font-size:28px}.pl .n{font-size:48px}.pl .b{font-size:12px;padding:16px 8px}
+ .gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 140px 140px}.gal .soon:first-child{grid-column:span 2;grid-row:auto}
+ .vis .w{grid-template-columns:1fr;gap:40px}
+}
+@media(max-width:420px){.pg{grid-template-columns:1fr}.pl .b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.hero .lead,.cta,.meta{opacity:1;transform:none}.hero h1 .l b{transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="w">
+ <a href="#top" class="logo"><b>START</b>FIT</a>
+ <div class="nl"><a href="#modalidades">Modalidades</a><a href="#planos">Planos</a><a href="#estrutura">Estrutura</a><a href="#visita">Horários</a></div>
+ <button class="mb" id="mb" aria-label="Abrir menu">Menu</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+ <div class="lb"><span>Capanema · Centro</span></div>
+ <h1><span class="l"><b>Dê o start</b></span><span class="l"><b>no seu treino.</b></span></h1>
+ <p class="lead">Musculação, Muay Thai e o Esquenta de sábado, de segunda a sexta das 5h às 23h.</p>
+ <div class="cta">
+  <a class="b wa" data-m="Oi, vim pelo site e quero me matricular na Start Fit.">Quero me matricular <span class="ar">&rarr;</span></a>
+  <a class="b ol" href="#planos">Ver planos</a>
+ </div>
+ <div class="meta"><span><b>4,9</b> no Google</span><span class="st" id="st"><i></i><span>Aberta agora</span></span></div>
+</div></header>
+<div class="stripes" aria-hidden="true"></div>
+
+<section id="modalidades"><div class="w">
+ <div class="lb"><span>Modalidades</span></div>
+ <h2 class="rv">Escolha seu <span>start</span></h2>
+ <div class="mods">
+  <article class="md rv"><div class="soon"><b>START FIT</b><span>Foto em breve</span></div><div class="tx"><span class="tag">Seg a sex · 5h às 23h</span><h3>Musculação</h3><p>Salão com iluminação nova, aparelhos pra todos os grupos musculares e treino no seu ritmo.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber sobre a musculação na Start Fit.">Quero treinar <span class="ar">&rarr;</span></a></div></article>
+  <article class="md rv"><div class="soon"><b>MUAY THAI</b><span>Foto em breve</span></div><div class="tx"><span class="tag">Aulas na academia</span><h3>Muay Thai</h3><p>Técnica, condicionamento e defesa pessoal com sacos de pancada e área própria.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber os horários do Muay Thai na Start Fit.">Quero lutar <span class="ar">&rarr;</span></a></div></article>
+  <article class="md rv"><div class="soon"><b>ESQUENTA</b><span>Foto em breve</span></div><div class="tx"><span class="tag">Sábado · 15h às 21h</span><h3>Esquenta</h3><p>O treino de sábado à tarde pra fechar a semana com energia, aberto até pra quem não é aluno.</p><a class="b wa" data-m="Oi, vim pelo site e quero participar do Esquenta de sábado na Start Fit.">Quero ir <span class="ar">&rarr;</span></a></div></article>
+ </div>
+</div></section>
+
+<section class="esq"><div class="w">
+ <div>
+  <div class="lb" style="background:#000;color:var(--y)"><span>Todo sábado</span></div>
+  <h2 class="rv">O <span>Esquenta</span> da Start Fit</h2>
+  <p class="rv">Sábado das 15h às 21h. Traz um amigo, treina junto e conhece a academia.</p>
+  <a class="b wa" data-m="Oi, vim pelo site e quero participar do Esquenta de sábado.">Garantir meu Esquenta <span class="ar">&rarr;</span></a>
+ </div>
+ <div class="pr2 rv"><div class="pc2"><small>Alunos</small><b>R$ 5</b></div><div class="pc2"><small>Não alunos</small><b>R$ 10</b></div></div>
+</div></section>
+
+<section id="planos"><div class="w">
+ <div class="lb"><span>Planos</span></div>
+ <h2 class="rv">Escolha e <span>comece</span></h2>
+ <div class="pg">
+  <div class="pl rv"><span class="n">01<small>mês</small></span><h3>Mensal</h3><p>Pra começar agora</p><div class="v">Valor no WhatsApp</div><a class="b wa" data-m="Oi, vim pelo site e quero fazer minha matrícula no plano mensal da Start Fit.">Fazer matrícula</a></div>
+  <div class="pl rv"><span class="n">03<small>meses</small></span><h3>Trimestral</h3><p>Ritmo de verdade</p><div class="v">Valor no WhatsApp</div><a class="b wa" data-m="Oi, vim pelo site e quero fazer minha matrícula no plano trimestral da Start Fit.">Fazer matrícula</a></div>
+  <div class="pl hl rv"><span class="n">06<small>meses</small></span><h3>Semestral</h3><p>Resultado que aparece</p><div class="v">Valor no WhatsApp</div><a class="b wa" data-m="Oi, vim pelo site e quero fazer minha matrícula no plano semestral da Start Fit.">Fazer matrícula</a></div>
+  <div class="pl rv"><span class="n">12<small>meses</small></span><h3>Anual</h3><p>O ano inteiro treinando</p><div class="v">Valor no WhatsApp</div><a class="b wa" data-m="Oi, vim pelo site e quero fazer minha matrícula no plano anual da Start Fit.">Fazer matrícula</a></div>
+ </div>
+</div></section>
+
+<section id="estrutura" style="padding-top:20px"><div class="w">
+ <div class="lb"><span>Estrutura</span></div>
+ <h2 class="rv">Estrutura da <span>Start Fit</span></h2>
+ <div class="gal"><div class="soon rv"><b>SALÃO</b><span>Foto em breve</span></div><div class="soon rv"><b>LUZ</b><span>Foto em breve</span></div><div class="soon rv"><b>MUAY</b><span>Foto em breve</span></div><div class="soon rv"><b>PESOS</b><span>Foto em breve</span></div><div class="soon rv"><b>CARDIO</b><span>Foto em breve</span></div></div>
+</div></section>
+
+<section class="vis" id="visita"><div class="w">
+ <div>
+  <div class="lb"><span>Horários</span></div>
+  <h2 class="rv">Quando <span>treinar</span></h2>
+  <ul class="hrs" id="hrs"></ul>
+ </div>
+ <div class="loc rv">
+  <div class="lb"><span>Onde fica</span></div>
+  <h3>Av. Salim Abude, 725</h3>
+  <p>Centro · Capanema-PA</p>
+  <div class="acts">
+   <a class="b" href="https://www.google.com/maps/search/?api=1&query=Academia+Start+Fit+Av+Salim+Abude+725+Capanema" target="_blank" rel="noopener">Como chegar <span class="ar">&nearr;</span></a>
+   <a class="b ol wa" data-m="Oi, vim pelo site e quero agendar uma visita na Start Fit.">Agendar visita</a>
+   <a class="igb" href="https://instagram.com/startfitcapanema" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@startfitcapanema</a>
+  </div>
+ </div>
+</div></section>
+
+<div class="stripes" aria-hidden="true"></div>
+<section class="fin"><div class="w">
+ <h2 class="rv">Bora dar o <span>start?</span></h2>
+ <p class="rv">Chama a gente no WhatsApp e começa ainda esta semana.</p>
+ <a class="b wa rv" data-m="Oi, vim pelo site e quero começar a treinar na Start Fit.">Começar na Start Fit <span class="ar">&rarr;</span></a>
+</div></section>
+<footer><div class="w"><span>Start Fit Academia · Av. Salim Abude, 725 · Centro · Capanema-PA</span><span>(91) 99111-8634</span></div></footer>
+
+<a class="fab wa" aria-label="Falar no WhatsApp" data-m="Oi, vim pelo site da Start Fit."><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7C28.7 8.6 23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+const NUM='5591991118634';
+document.querySelectorAll('.wa').forEach(a=>{a.href='https://wa.me/'+NUM+'?text='+encodeURIComponent(a.dataset.m);a.target='_blank';a.rel='noopener'});
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('on',scrollY>30),{passive:true});
+document.getElementById('mb').onclick=()=>nav.classList.toggle('op');document.querySelectorAll('.nl a').forEach(a=>a.onclick=()=>nav.classList.remove('op'));
+document.querySelectorAll('.b').forEach(b=>b.addEventListener('touchstart',()=>{b.classList.add('tap');setTimeout(()=>b.classList.remove('tap'),500)},{passive:true}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+const H={1:[['05:00','23:00']],2:[['05:00','23:00']],3:[['05:00','23:00']],4:[['05:00','23:00']],5:[['05:00','23:00']],6:[['07:00','12:00'],['15:00','21:00']],0:[]};
+const N=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Belem'})),d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+const toM=s=>+s.slice(0,2)*60+ +s.slice(3);
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(k=>`<li class="${k===d?'td':''}"><b>${N[k]}</b><span>${H[k].length?H[k].map(x=>x.join(' às ')).join(' · ')+(k===6?' (Esquenta)':''):'Fechado'}</span></li>`).join('');
+const open=H[d].some(([a,b])=>m>=toM(a)&&m<toM(b));const st=document.getElementById('st');
+if(!open){st.classList.add('off');let nx='';for(let i=0;i<8&&!nx;i++){const k=(d+i)%7;for(const [a] of H[k]){if(i>0||toM(a)>m){nx=(i===0?'hoje':i===1?'amanhã':N[k].toLowerCase())+' às '+a;break}}}st.lastElementChild.textContent='Fechada · abre '+nx}
+</script>
+</body>
+</html>
