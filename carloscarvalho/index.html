@@ -58,7 +58,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:78px
 .mb{display:none;width:48px;height:48px;border-radius:50%;background:var(--rd);color:#fff;border:0;cursor:pointer;font:800 11px/1 'Montserrat';text-transform:uppercase}
 /* hero */
 .hero{position:relative;isolation:isolate;min-height:100svh;display:flex;align-items:center;padding:130px 0 80px;overflow:hidden}
-.rings{position:absolute;right:-12vw;top:50%;width:min(900px,95vw);aspect-ratio:3/1.2;transform:translateY(-50%);opacity:.5;z-index:-1}
+.rings{position:absolute;right:-14vw;top:50%;width:min(980px,100vw);transform:translateY(-50%);opacity:.06;z-index:-1;pointer-events:none}
 .rings span{position:absolute;top:0;aspect-ratio:1;height:100%;border-radius:50%;border:clamp(10px,1.6vw,22px) solid #1d1d21}
 .rings span:nth-child(1){left:0}.rings span:nth-child(2){left:31%;border-color:rgba(227,38,45,.35)}.rings span:nth-child(3){left:62%}
 .hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
@@ -108,6 +108,7 @@ body.ready .tk{transform:rotate(-2deg);opacity:1}
 .mo .bx .b{margin-top:20px}
 .soon{position:relative;border-radius:14px;background:var(--bg2);border:1px solid var(--ln);min-height:220px;display:grid;place-content:center;justify-items:center;gap:12px;overflow:hidden}
 .soon .rg{display:flex}.soon .rg i{width:38px;height:38px;border-radius:50%;border:5px solid #2c2c31;margin-left:-6px}.soon .rg i:nth-child(2){border-color:var(--rd2)}
+.soon .pm2{width:110px;opacity:.28}
 .soon span{font:800 12px/1 'Montserrat';letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
 .soon::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.05) 50%,transparent 60%);transform:translateX(-100%);animation:sh 3.2s infinite}
 @keyframes sh{to{transform:translateX(100%)}}
@@ -142,6 +143,7 @@ body.ready .tk{transform:rotate(-2deg);opacity:1}
 .fin{text-align:center;padding:140px 0}
 .fin h2{font-size:clamp(46px,8.6vw,124px)}
 .fin p{color:var(--mut);margin:20px auto 32px;max-width:460px;font-size:19px}
+.flogo{width:min(260px,60vw);margin:0 auto 34px;transform:perspective(800px) rotateY(-180deg) scale(.6);opacity:0;transition:transform 1.2s var(--e),opacity .6s}.fin.in .flogo{transform:none;opacity:1}
 .fin .rings2{display:flex;justify-content:center;margin-bottom:34px}
 .fin .rings2 i{width:56px;height:56px;border-radius:50%;border:8px solid var(--wh);margin:0 -5px;transform:scale(0);transition:transform .7s var(--e)}
 .fin .rings2 i:nth-child(2){border-color:var(--rd);transition-delay:.12s}.fin .rings2 i:nth-child(3){transition-delay:.24s}
@@ -185,7 +187,7 @@ body.ready .fab{transform:none;transition-delay:.9s}
 </div></nav>
 
 <header class="hero" id="top">
- <div class="rings" id="rings" aria-hidden="true"><span></span><span></span><span></span></div>
+ <img class="rings mx" id="rings" alt="" aria-hidden="true">
  <div class="w">
   <div>
    <span class="lb"><b></b>Centro · Abaetetuba</span>
@@ -208,10 +210,10 @@ body.ready .fab{transform:none;transition-delay:.9s}
  <span class="lb"><b></b>Modalidades</span>
  <h2 class="rv">Escolha como você <i>quer treinar</i></h2>
  <div class="ml">
-  <div class="mo op rv"><button aria-expanded="true"><h3><i>Musculação</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Aparelhos, peso livre e cárdio, com orientação pra você treinar certo desde o primeiro dia.</p><a class="b wa" data-m="Oi, vim pelo site e quero treinar musculação na Carlos Carvalho.">Quero treinar <span class="ar">&rarr;</span></a></div><div class="soon"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div></div></div></div></div>
-  <div class="mo rv"><button aria-expanded="false"><h3>Treino <i>funcional</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Aula em turma pra ganhar condicionamento, força e queimar calorias com quem treina junto.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber os horários do treino funcional na Carlos Carvalho.">Ver horários da aula <span class="ar">&rarr;</span></a></div><div class="soon"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div></div></div></div></div>
-  <div class="mo rv"><button aria-expanded="false"><h3>Muay <i>Thai</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Técnica, defesa pessoal e muito condicionamento. Pra quem nunca lutou e pra quem já treina.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber os horários do Muay Thai na Carlos Carvalho.">Ver horários da aula <span class="ar">&rarr;</span></a></div><div class="soon"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div></div></div></div></div>
-  <div class="mo rv"><button aria-expanded="false"><h3><i>Dança</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Treino animado pra suar se divertindo, ótimo pra quem quer sair da rotina.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber os horários da dança na Carlos Carvalho.">Ver horários da aula <span class="ar">&rarr;</span></a></div><div class="soon"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div></div></div></div></div>
+  <div class="mo op rv"><button aria-expanded="true"><h3><i>Musculação</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Aparelhos, peso livre e cárdio, com orientação pra você treinar certo desde o primeiro dia.</p><a class="b wa" data-m="Oi, vim pelo site e quero treinar musculação na Carlos Carvalho.">Quero treinar <span class="ar">&rarr;</span></a></div><div class="soon"><img class="pm2 mx" alt=""><span>Foto em breve</span></div></div></div></div></div>
+  <div class="mo rv"><button aria-expanded="false"><h3>Treino <i>funcional</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Aula em turma pra ganhar condicionamento, força e queimar calorias com quem treina junto.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber os horários do treino funcional na Carlos Carvalho.">Ver horários da aula <span class="ar">&rarr;</span></a></div><div class="soon"><img class="pm2 mx" alt=""><span>Foto em breve</span></div></div></div></div></div>
+  <div class="mo rv"><button aria-expanded="false"><h3>Muay <i>Thai</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Técnica, defesa pessoal e muito condicionamento. Pra quem nunca lutou e pra quem já treina.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber os horários do Muay Thai na Carlos Carvalho.">Ver horários da aula <span class="ar">&rarr;</span></a></div><div class="soon"><img class="pm2 mx" alt=""><span>Foto em breve</span></div></div></div></div></div>
+  <div class="mo rv"><button aria-expanded="false"><h3><i>Dança</i></h3><span class="pm"></span></button><div class="bd"><div><div class="bx"><div><p>Treino animado pra suar se divertindo, ótimo pra quem quer sair da rotina.</p><a class="b wa" data-m="Oi, vim pelo site e quero saber os horários da dança na Carlos Carvalho.">Ver horários da aula <span class="ar">&rarr;</span></a></div><div class="soon"><img class="pm2 mx" alt=""><span>Foto em breve</span></div></div></div></div></div>
  </div>
 </div></section>
 
@@ -232,10 +234,10 @@ body.ready .fab{transform:none;transition-delay:.9s}
  <span class="lb"><b></b>Estrutura</span>
  <h2 class="rv">Tudo em <i>um só lugar</i></h2>
  <div class="gal">
-  <div class="soon rv"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div>
-  <div class="soon rv"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div>
-  <div class="soon rv"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div>
-  <div class="soon rv"><div class="rg"><i></i><i></i><i></i></div><span>Foto em breve</span></div>
+  <div class="soon rv"><img class="pm2 mx" alt=""><span>Foto em breve</span></div>
+  <div class="soon rv"><img class="pm2 mx" alt=""><span>Foto em breve</span></div>
+  <div class="soon rv"><img class="pm2 mx" alt=""><span>Foto em breve</span></div>
+  <div class="soon rv"><img class="pm2 mx" alt=""><span>Foto em breve</span></div>
  </div>
 </div></section>
 
@@ -255,7 +257,7 @@ body.ready .fab{transform:none;transition-delay:.9s}
 </div></section>
 
 <section class="fin" id="fin"><div class="w">
- <div class="rings2" aria-hidden="true"><i></i><i></i><i></i></div>
+ <img class="flogo mx" alt="Carlos Carvalho Fitness Center">
  <h2 class="rv">Venha fazer parte <i>dessa família</i></h2>
  <p class="rv">Chama a gente no WhatsApp e começa ainda esta semana.</p>
  <a class="b wa rv" data-m="Oi, vim pelo site e quero começar a treinar na Carlos Carvalho.">Começar agora <span class="ar">&rarr;</span></a>
@@ -264,6 +266,7 @@ body.ready .fab{transform:none;transition-delay:.9s}
 
 <a class="fab wa" aria-label="Falar no WhatsApp" data-m="Oi, vim pelo site da Carlos Carvalho."><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7C28.7 8.6 23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
 <script>
+const MK=document.querySelector('#intro .mk').src;document.querySelectorAll('.mx').forEach(i=>i.src=MK);
 const NUM='5591988504604';
 document.querySelectorAll('.wa').forEach(a=>{a.href='https://wa.me/'+NUM+'?text='+encodeURIComponent(a.dataset.m);a.target='_blank';a.rel='noopener'});
 const B=document.body,I=document.getElementById('intro');
