@@ -171,6 +171,11 @@ a{color:inherit;text-decoration:none}
 .loc .st{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;margin-top:16px}
 .loc .st i{width:9px;height:9px;border-radius:50%;background:#888}
 .loc .st.open i{background:#3ddc6c}
+.hr{list-style:none;margin-top:18px}
+.hr li{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.hr li:last-child{border-bottom:0}
+.hr li b{color:var(--white);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hr li.today span{color:var(--y);font-weight:700}
 @media(max-width:760px){.loc{grid-template-columns:1fr}}
 
 .faq{margin-top:40px;border-top:1px solid var(--line);max-width:860px}
@@ -333,15 +338,17 @@ footer{border-top:1px solid var(--line);padding:56px 0 110px;overflow:hidden}
       <div class="rv">
         <h3>R. Joaquim Acácio, 1351</h3>
         <p>Brasília, Altamira - PA</p>
-        <span class="st open"><i></i><span>Fecha às 22h</span></span>
+        <span class="st" id="st"><i></i><span>Seg a sex 05h às 22h</span></span>
         <div class="btns">
           <a class="btn b-y" href="https://www.google.com/maps/search/?api=1&query=Fitzone+Academia+R.+Joaquim+Ac%C3%A1cio+1351+Altamira" target="_blank" rel="noopener"><span class="t"><span>Abrir no mapa</span><span>Abrir no mapa</span></span><span class="ar">→</span></a>
         </div>
       </div>
       <div class="rv">
         <h3>Horários</h3>
-        <p>A academia fecha às 22h. Pergunte os horários de cada dia e dos feriados pelo WhatsApp.</p>
-        <div class="btns"><a class="btn b-o" href="https://wa.me/559391452449?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20Fitzone%20e%20quero%20saber%20os%20hor%C3%A1rios." target="_blank" rel="noopener"><span class="t"><span>Ver horários</span><span>Ver horários</span></span></a></div>
+        <ul class="hr">
+          <li id="h-sem"><span>Segunda a sexta</span><b>05h às 22h</b></li>
+          <li id="h-fds"><span>Sábado, domingo e feriados</span><b>09h às 15h</b></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -355,6 +362,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 110px;overflow:hidden}
       <details><summary>Como faço a matrícula?<i></i></summary><p>Toque em qualquer botão do site e fale com a equipe pelo WhatsApp. Eles te passam os valores e você já começa.</p></details>
       <details><summary>Quem nunca treinou pode começar?<i></i></summary><p>Pode sim. A equipe orienta no salão pra você treinar com segurança desde o primeiro dia.</p></details>
       <details><summary>Tem área de cardio?<i></i></summary><p>Tem sim. No mezanino ficam as esteiras, o elíptico e as bikes.</p></details>
+      <details><summary>Qual o horário de funcionamento?<i></i></summary><p>De segunda a sexta das 05h às 22h. Sábado, domingo e feriados das 09h às 15h.</p></details>
       <details><summary>Onde fica a Fitzone?<i></i></summary><p>Na R. Joaquim Acácio, 1351, bairro Brasília, em Altamira - PA.</p></details>
     </div>
   </div>
@@ -405,6 +413,12 @@ addEventListener('scroll',z,{passive:true});addEventListener('resize',z);z();
 
 
 
+/* aberto agora (fuso de Belém) */
+var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/Belem',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};
+f.forEach(function(p){o[p.type]=p.value});var wd=o.weekday,mins=(+o.hour%24)*60+(+o.minute),fds=(wd==='Sat'||wd==='Sun');
+var ab=fds?540:300,fe=fds?900:1320,st=document.getElementById('st'),aberto=mins>=ab&&mins<fe;
+st.classList.toggle('open',aberto);st.lastElementChild.textContent=aberto?'Aberta agora · fecha às '+(fds?'15h':'22h'):'Fechada agora · abre às '+(fds?'09h':'05h');
+document.getElementById(fds?'h-fds':'h-sem').classList.add('today');
 var g=document.getElementById('giant');
 new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)g.classList.add('full')})},{threshold:.5}).observe(g);
 })();
